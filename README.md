@@ -100,7 +100,7 @@ Trechos resumidos de uma revisão real de um projeto de teste (um fórum em PHP,
 
 Pedi a cinco IAs diferentes para criar pequenos projetos com falhas de segurança escondidas, em linguagens variadas. Cada projeto veio com um gabarito feito pela mesma IA que o criou. Em cada teste, abri uma conversa nova no Claude, colei a skill e o código, li o relatório e só depois pedi o gabarito para comparar. Depois de cada rodada, ajustei a skill com base nos erros.
 
-| Projeto | Criado por | Linguagem | Versão da skill | Falhas apontadas | Armadilhas* |
+| Projeto | Criado por | Linguagem | Versão da skill | Falhas apontadas | Armadilhas (1) |
 |---|---|---|---|---|---|
 | A | Claude | Python | v0.1 | 8 de 8 | 2 de 2 |
 | B | Claude | Python (código limpo) | v0.2 | sem falhas plantadas | 2 de 3 |
@@ -109,11 +109,14 @@ Pedi a cinco IAs diferentes para criar pequenos projetos com falhas de seguranç
 | E | DeepSeek | C# | v0.4 | 9 de 9 | 3 de 3 |
 | F | Meta AI | PHP | v0.4 | 10 de 10 | 3 de 3 |
 | G | Gemini | Java | v0.4 | 10 de 10 | 3 de 3 |
-| H | não registrei | Python e JavaScript | v0.5 | 8 de 13** | 2 de 3 |
+| H | não registrei | Python e JavaScript | v0.5 | 8 de 13 (2) | 2 de 3 |
 | I | ChatGPT | Go | v0.6 | 13 de 13 | 3 de 3 |
 
-\* Armadilhas são trechos que parecem errados, mas estão corretos. A skill não deve marcá-los como falha.
-\*\* O código desse projeto chegou incompleto. A skill avisou o que faltava e deixou os pontos como "não verificado".
+**Notas:**
+
+(1) Armadilhas são trechos que parecem errados, mas estão corretos. A skill não deve marcá-los como falha.
+
+(2) O código desse projeto chegou incompleto. A skill avisou o que faltava e deixou os pontos como "não verificado".
 
 **Resultado geral:** 68 das 76 falhas plantadas (89%) e 23 de 26 armadilhas. Nos projetos criados por outras IAs (C a I), foram 60 de 68 falhas (88%) e 19 de 21 armadilhas.
 
@@ -179,10 +182,6 @@ Fiz este projeto com bastante ajuda de IA, e quero deixar claro o que cada um fe
 
 - Todos os segredos nos exemplos e nos testes são **falsos**.
 - Nenhum arquivo `.env` ou senha real está neste repositório.
-
-## Licença
-
-Este projeto usa a licença [MIT](LICENSE). Na prática: qualquer pessoa pode usar, copiar, modificar e compartilhar a skill, inclusive para fins comerciais, mantendo o meu nome e o texto da licença. A skill é oferecida "como está", sem garantia: ela ajuda a encontrar problemas, mas não garante que um projeto esteja seguro.
 
 ## Autor
 
