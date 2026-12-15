@@ -1,6 +1,16 @@
 ---
 name: revisor-seguranca
-description: Revisa a segurança de código e de arquivos de projeto (Python, JavaScript, Java, C#, PHP, Go, SQL, HTML e outros) e entrega um relatório em semáforo (vermelho, amarelo, verde e cinza) dizendo onde está cada achado, por que é um risco e como corrigir. Adapta-se a quem usa: idioma, nível (iniciante ou experiente), modo (rápido, detalhado, só vermelhos, checklist ou exercício), foco e escopo. Use sempre que o usuário pedir para revisar, auditar ou checar a segurança de um projeto, trecho de código, repositório ou arquivo de configuração, ou perguntar se um código é seguro ou se pode ser publicado no GitHub, mesmo sem usar a palavra "segurança". Also use for English requests such as "security review", "audit this code" or "is this code safe?".
+description: >
+  Revisa a segurança de código e de arquivos de projeto (Python, JavaScript,
+  Java, C#, PHP, Go, SQL, HTML e outros) e entrega um relatório em semáforo
+  (vermelho, amarelo, verde e cinza), indicando onde está cada achado,
+  por que representa um risco e como corrigir. Adapta-se ao idioma, nível
+  (iniciante ou experiente), modo (rápido, detalhado, só vermelhos,
+  checklist ou exercício), foco e escopo. Use sempre que o usuário pedir
+  para revisar, auditar ou checar a segurança de um projeto, trecho de código,
+  repositório ou arquivo de configuração, ou perguntar se um código é seguro
+  ou se pode ser publicado no GitHub. Também use para solicitações em inglês
+  como "security review", "audit this code" ou "is this code safe?".
 ---
 
 # Revisor de Segurança (v1.0)
